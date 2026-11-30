@@ -1,9 +1,18 @@
 .li {
-  position: relative;
-  list-style: none;
-  margin-left: 20px;
-  margin-right: 20px;
-  top: -10px;
+  width: 150px;
+  min-height: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgb(30, 30, 30);
+  font-family: CL;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: 0.5s;
+  margin-bottom: 25px;
+  margin-left: -40px;
 }
 .nav {
   color: rgb(30, 30, 30);
@@ -20,10 +29,10 @@
   text-decoration: none;
   color: #009d81;
 }
-.active::after {
+/* .active::after {
   content: "";
   position: absolute;
-  bottom: -10px;
+  bottom: -5px;
   left: 0;
   width: 100%;
   height: 1px;
@@ -36,4 +45,4 @@
   to {
     transform: scaleX(1);
   }
-}
+} */
