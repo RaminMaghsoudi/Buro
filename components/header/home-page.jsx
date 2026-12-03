@@ -17,7 +17,7 @@ export default function HomePage() {
           className={classess.title}
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0 }}
+          transition={{ duration: 1, delay: 0.3 }}
         >
           Büroautomatisierung - Effizient und Modern
         </H2>
@@ -25,7 +25,7 @@ export default function HomePage() {
           className={classess.points}
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.3 }}
+          transition={{ duration: 1, delay: 0.6 }}
         >
           <FaSquare className={classess.FaSquare} size={7} />
           <FaSquare className={classess.FaSquare} size={7} />
@@ -35,7 +35,7 @@ export default function HomePage() {
           className={classess.subTitle}
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.6 }}
+          transition={{ duration: 1, delay: 0.9 }}
         >
           Büroautomatisierung mit <strong>BüROAUT</strong>
         </H3>
@@ -43,7 +43,7 @@ export default function HomePage() {
           className={classess.describe}
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.9 }}
+          transition={{ duration: 1, delay: 1.2 }}
         >
           Die Büroautomatisierung erleichtert die täglichen Arbeitsabläufe durch
           digitale Lösungen und moderne Technologien. Sie spart Zeit, reduziert
@@ -53,7 +53,7 @@ export default function HomePage() {
           <DIV
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 1.2 }}
+            transition={{ duration: 1, delay: 1.5 }}
           >
             <NavLink href="/preis">
               <Box className={classess.navlink1}>Preis</Box>
@@ -62,7 +62,7 @@ export default function HomePage() {
           <DIV
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 1.5 }}
+            transition={{ duration: 1, delay: 1.8 }}
           >
             <NavLink href="/aufgaben">
               <Box className={classess.navlink2}>Aufgaben</Box>

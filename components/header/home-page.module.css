@@ -25,6 +25,8 @@
   margin-top: -50px;
   width: 50%;
   height: auto;
+  border: 15px solid #212e37;
+  border-radius: 0 100px 0 100px;
 }
 .title {
   text-transform: uppercase;
