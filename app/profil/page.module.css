@@ -1,0 +1,13 @@
+.ProfilePage {
+  width: calc(100% - 51px);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+.ProfilePage::-webkit-scrollbar {
+  display: none;
+}

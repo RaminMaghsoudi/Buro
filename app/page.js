@@ -1,9 +1,5 @@
-import HomePage from "@/components/header/home-page";
+import classess from "./page.module.css";
 
 export default function Home() {
-  return (
-    <>
-      <HomePage />
-    </>
-  );
+  return <main className={classess["home-page"]}></main>;
 }
