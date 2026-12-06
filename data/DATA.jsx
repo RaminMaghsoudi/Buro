@@ -63,7 +63,7 @@ export const Features_Price = [
     title: "Vorhandene Rechnungen",
     description:
       "Greifen Sie auf bereits erstellte Rechnungen zu. Sehen Sie Rechnungsdetails ein und verwalten Sie Ihre bisherigen Abrechnungen.",
-    href: "/rechnungen",
+    href: "/preis",
     baceicon: FaChevronRight,
   },
   {

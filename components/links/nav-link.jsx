@@ -7,7 +7,6 @@ import { menuItems } from "@/data/DATA";
 
 export default function Navlink() {
   const path = usePathname();
-  console.log(path);
 
   return (
     <>

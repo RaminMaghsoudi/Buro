@@ -1,5 +1,5 @@
-import "./page.module.css";
-import { Box } from "@mui/material";
+import classess from "./page.module.css";
+import PriceSidebar from "@/components/header/price-sidebar";
 
 export const metadata = {
   title: "Price List | Büro Automation",
@@ -25,6 +25,11 @@ export const metadata = {
   },
 };
 
-export default function PriceLayout({ children }) {
-  return <div>645{children}</div>;
+export default async function PriceLayout({ children }) {
+  return (
+    <main className={classess.PricePage}>
+      <PriceSidebar />
+      {children}
+    </main>
+  );
 }

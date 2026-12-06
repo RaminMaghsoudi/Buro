@@ -7,49 +7,8 @@
   justify-content: flex-start;
   overflow: hidden;
 }
-.Sidebar {
-  height: 100%;
-  flex-shrink: 0;
-  overflow: hidden;
-  background-color: #f6f6f6;
-  border-right: 1px solid #e4e4e4;
-}
 .MainContent {
   height: 100%;
   min-width: 0;
   flex-shrink: 0;
-}
-.wrapper {
-  display: flex;
-  flex-direction: row;
-  margin-left: 10px;
-  width: 200px;
-  min-height: 28px;
-  align-items: center;
-  border-radius: 15px;
-  transition: 0.5s;
-  cursor: pointer;
-  text-decoration: none;
-}
-.wrapper:hover {
-  background-color: #e5e5e5;
-}
-.Icon {
-  color: rgb(128, 128, 128, 0.7);
-  margin-right: 5px;
-  margin-top: 2px;
-  margin-left: 5px;
-}
-.title {
-  color: rgb(70, 70, 70);
-  font-family: CL;
-  font-size: 0.9rem;
-}
-.header-search {
-  width: 220px;
-  min-height: 50px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
 }
