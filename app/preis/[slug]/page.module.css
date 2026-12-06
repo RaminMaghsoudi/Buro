@@ -1,0 +1,10 @@
+.PricePageSlug {
+  width: calc(100% - 271px);
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: black;
+  margin-left: 220px;
+}

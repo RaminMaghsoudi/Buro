@@ -7,6 +7,7 @@ import { menuItems } from "@/data/DATA";
 
 export default function Navlink() {
   const path = usePathname();
+  console.log(path);
 
   return (
     <>
@@ -15,16 +16,16 @@ export default function Navlink() {
           <Link
             key={href}
             href={id !== 6 ? href : ""}
-            className={
-              path.startsWith(href)
-                ? `${classess["main-header-link"]} ${classess.active}`
-                : classess["main-header-link"]
-            }
+            className={classess["main-header-link"]}
             aria-label={label}
             data-tooltip={label}
           >
             <Icon
-              className={classess["main-header-icon"]}
+              className={
+                path.startsWith(href) && id !== 1
+                  ? `${classess["main-header-icon"]} ${classess.active}`
+                  : classess["main-header-icon"]
+              }
               aria-hidden="true"
               focusable="false"
               size={

@@ -76,3 +76,6 @@ export const Features_Price = [
     baceicon: FaChevronRight,
   },
 ];
+export const Constant = [
+  { id: 1, GR: "Kategorien für Dienstleistungen und Preise" },
+];
