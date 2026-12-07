@@ -3,6 +3,7 @@ import { FaRegBell } from "react-icons/fa";
 import { IoSearchOutline } from "react-icons/io5";
 import Edit from "@/assets/images/edit.png";
 import Image from "next/image";
+import { BsExclamationLg } from "react-icons/bs";
 
 export default async function PriceForm({ encodedSlug }) {
   return (
@@ -35,12 +36,18 @@ export default async function PriceForm({ encodedSlug }) {
       <section className={classess.bodi} aria-label="Dienstleistungspreise">
         <div className={classess["bodi-header"]}>
           <div className={classess["bodi-header-title"]}>
-            <Image src={Edit} alt="bearbeiten" />
+            <Image src={Edit} alt="bearbeiten" width={35} height={35} />
             <h1 className={classess["bodi-header-title-text"]}>
               {encodedSlug}
             </h1>
           </div>
-          <div className={classess["bodi-header-info"]}>2</div>
+          <div className={classess["bodi-header-info"]}>
+            <BsExclamationLg size={13} className={classess.BsExclamationLg} />
+            <h3 className={classess["bodi-header-info-text"]}>
+              Füllen Sie die folgenden Felder aus, um einen neuen Preis zu
+              speichern.
+            </h3>
+          </div>
         </div>
       </section>
       <footer className={classess.footer}>{/* Footer content */}</footer>

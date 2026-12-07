@@ -125,7 +125,7 @@
 }
 .bodi-header {
   width: calc(100% - 50px);
-  min-height: 50px;
+  min-height: 60px;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -135,14 +135,28 @@
   display: flex;
   flex-direction: row;
   width: 50%;
-  min-height: 50px;
-  background-color: #008191;
+  min-height: 60px;
+  align-items: center;
+}
+.bodi-header-info {
+  display: flex;
+  flex-direction: column;
 }
 .bodi-header-title-text {
   font-family: CL;
   font-size: 1.1rem;
   margin-left: 10px;
   color: #060a30;
-  width: 50%;
-  min-height: 50px;
+}
+.BsExclamationLg {
+  padding: 3px;
+  background-color: #4eb3c1;
+  border-radius: 50%;
+  color: white;
+}
+.bodi-header-info-text {
+  font-family: CL;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  color: #060a30;
 }
