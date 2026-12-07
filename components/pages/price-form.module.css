@@ -4,9 +4,10 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  background-color: #f9fbfc;
 }
 .header {
-  width: 100%;
+  width: calc(100% - 50px);
   min-height: 80px;
   display: flex;
   flex-direction: row;
@@ -22,14 +23,12 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  margin-right: 50px;
   max-height: 40px;
 }
 .header-title-line {
   width: 4px;
   min-height: 40px;
   background-color: #008191;
-  margin-left: 50px;
 }
 .header-title-text {
   display: flex;
@@ -103,8 +102,47 @@
   content: "";
   position: absolute;
   left: 0;
-  width: 2px;
+  width: 1px;
   height: 24px;
   background: #b2b9c9;
   border-radius: 2px;
+}
+.bodi {
+  width: calc(100% - 50px);
+  min-height: calc(50vh - 60px);
+  border: 1px solid #e4e4e4;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 0 0 0.5rem #e4e4e4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer {
+  width: calc(100% - 50px);
+  min-height: calc(50vh - 60px);
+  margin-top: 15px;
+}
+.bodi-header {
+  width: calc(100% - 50px);
+  min-height: 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.bodi-header-title {
+  display: flex;
+  flex-direction: row;
+  width: 50%;
+  min-height: 50px;
+  background-color: #008191;
+}
+.bodi-header-title-text {
+  font-family: CL;
+  font-size: 1.1rem;
+  margin-left: 10px;
+  color: #060a30;
+  width: 50%;
+  min-height: 50px;
 }

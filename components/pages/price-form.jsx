@@ -1,6 +1,8 @@
 import classess from "./price-form.module.css";
 import { FaRegBell } from "react-icons/fa";
 import { IoSearchOutline } from "react-icons/io5";
+import Edit from "@/assets/images/edit.png";
+import Image from "next/image";
 
 export default async function PriceForm({ encodedSlug }) {
   return (
@@ -9,7 +11,7 @@ export default async function PriceForm({ encodedSlug }) {
         <div className={classess["header-title"]}>
           <div className={classess["header-title-line"]}></div>
           <div className={classess["header-title-text"]}>
-            <h1 className={classess["header-title-title"]}>{encodedSlug}</h1>
+            <h1 className={classess["header-title-title"]}>Preis</h1>
             <p className={classess["header-title-subtitle"]}>
               Verwalten und bearbeiten Sie Ihre Dienstleistungspreise.
             </p>
@@ -31,7 +33,15 @@ export default async function PriceForm({ encodedSlug }) {
         </div>
       </header>
       <section className={classess.bodi} aria-label="Dienstleistungspreise">
-        {/* Price content */}
+        <div className={classess["bodi-header"]}>
+          <div className={classess["bodi-header-title"]}>
+            <Image src={Edit} alt="bearbeiten" />
+            <h1 className={classess["bodi-header-title-text"]}>
+              {encodedSlug}
+            </h1>
+          </div>
+          <div className={classess["bodi-header-info"]}>2</div>
+        </div>
       </section>
       <footer className={classess.footer}>{/* Footer content */}</footer>
     </main>
