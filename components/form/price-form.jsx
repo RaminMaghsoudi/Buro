@@ -45,10 +45,10 @@ export default function PriceFormDetect() {
         </div>
       </div>
       <div className={classess["bodi-form-down"]}>
-        <div className={classess["input-wrap"]}>
+        <div className={classess["input-wrap-description"]}>
           <strong>Erklärung.</strong>
-          <input
-            className={classess.input}
+          <textarea
+            className={classess.textarea}
             placeholder="Falls du eine Erklärung hast, füge sie hinzu."
             type="text"
             id="activate"
@@ -58,6 +58,9 @@ export default function PriceFormDetect() {
             required
           />
         </div>
+      </div>
+      <div className={classess["bodi-form-botton"]}>
+        
       </div>
     </form>
   );
