@@ -1,4 +1,6 @@
 import classess from "./price-form.module.css";
+import { RiLoopRightFill } from "react-icons/ri";
+import { IoSaveSharp } from "react-icons/io5";
 
 export default function PriceFormDetect() {
   return (
@@ -60,7 +62,14 @@ export default function PriceFormDetect() {
         </div>
       </div>
       <div className={classess["bodi-form-botton"]}>
-        
+        <button className={classess.reset}>
+          <RiLoopRightFill size={16} />
+          Zurücksetzen
+        </button>
+        <button className={classess.save}>
+          <IoSaveSharp size={16} />
+          Speichern
+        </button>
       </div>
     </form>
   );

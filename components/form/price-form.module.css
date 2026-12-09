@@ -19,7 +19,7 @@
   flex-direction: row;
   width: 100%;
   min-height: calc((((100vh - 80px) / 2) - 0px) / 3);
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
 }
 .input-wrap {
@@ -58,4 +58,40 @@
   text-align: left;
   margin-top: 5px;
   resize: none;
+}
+.reset {
+  display: flex;
+  flex-direction: row;
+  width: 160px;
+  min-height: 45px;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: CL;
+  font-size: 1rem;
+  background-color: #eef1f6;
+  border: none;
+  gap: 8px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+.save {
+  display: flex;
+  flex-direction: row;
+  width: 160px;
+  min-height: 45px;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: CL;
+  font-size: 1rem;
+  background-color: #098190;
+  border: none;
+  gap: 8px;
+  cursor: pointer;
+  color: white;
+  margin-right: 20px;
+  background-image: url("../../assets/images/bak.jpg");
 }
