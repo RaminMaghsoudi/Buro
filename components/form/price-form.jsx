@@ -1,0 +1,64 @@
+import classess from "./price-form.module.css";
+
+export default function PriceFormDetect() {
+  return (
+    <form id="preis-form" action={""}>
+      <div className={classess["bodi-form-up"]}>
+        <div className={classess["input-wrap"]}>
+          <strong>Die Aktivität.</strong>
+          <input
+            className={classess.input}
+            placeholder="Bitte geben Sie den Namen der Aktivität ein."
+            type="text"
+            id="activate"
+            name="activate"
+            value={""}
+            onChange={""}
+            required
+          />
+        </div>
+        <div className={classess["input-wrap"]}>
+          <strong>Die Art der Aktivität</strong>
+          <input
+            className={classess.input}
+            placeholder="Bitte geben Sie die Art der Aktivität an."
+            type="text"
+            id="activate"
+            name="activate"
+            value={""}
+            onChange={""}
+            required
+          />
+        </div>
+        <div className={classess["input-wrap"]}>
+          <strong>Den Stückpreis.</strong>
+          <input
+            className={classess.input}
+            placeholder="Geben Sie den Stückpreis an."
+            type="number"
+            id="activate"
+            name="activate"
+            value={""}
+            onChange={""}
+            required
+          />
+        </div>
+      </div>
+      <div className={classess["bodi-form-down"]}>
+        <div className={classess["input-wrap"]}>
+          <strong>Erklärung.</strong>
+          <input
+            className={classess.input}
+            placeholder="Falls du eine Erklärung hast, füge sie hinzu."
+            type="text"
+            id="activate"
+            name="activate"
+            value={""}
+            onChange={""}
+            required
+          />
+        </div>
+      </div>
+    </form>
+  );
+}

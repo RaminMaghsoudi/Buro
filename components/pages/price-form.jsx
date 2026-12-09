@@ -4,6 +4,7 @@ import { IoSearchOutline } from "react-icons/io5";
 import Edit from "@/assets/images/edit.png";
 import Image from "next/image";
 import { BsExclamationLg } from "react-icons/bs";
+import PriceFormDetect from "../form/price-form";
 
 export default async function PriceForm({ encodedSlug }) {
   return (
@@ -49,6 +50,10 @@ export default async function PriceForm({ encodedSlug }) {
             </h3>
           </div>
         </div>
+        <div className={classess["bodi-form"]}>
+          <PriceFormDetect />
+        </div>
+        <div className={classess["bodi-button"]}></div>
       </section>
       <footer className={classess.footer}>{/* Footer content */}</footer>
     </main>
