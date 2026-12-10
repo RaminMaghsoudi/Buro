@@ -2,9 +2,11 @@ import classess from "./price-form.module.css";
 import { FaRegBell } from "react-icons/fa";
 import { IoSearchOutline } from "react-icons/io5";
 import Edit from "@/assets/images/edit.png";
+import List from "@/assets/images/list.png";
 import Image from "next/image";
 import { BsExclamationLg } from "react-icons/bs";
 import PriceFormDetect from "../form/price-form";
+import AccordionMenu from "../menu/accordion-menu";
 
 export default async function PriceForm({ encodedSlug }) {
   return (
@@ -57,12 +59,14 @@ export default async function PriceForm({ encodedSlug }) {
       <footer className={classess.footer}>
         <div className={classess["footer-header"]}>
           <div className={classess["footer-header-title"]}>
-            <Image src={Edit} alt="bearbeiten" width={35} height={35} />
+            <Image src={List} alt="bearbeiten" width={35} height={35} />
             <h1 className={classess["footer-header-title-text"]}>
               Aktuelle Preisliste
             </h1>
           </div>
-          <div className={classess["footer-header-info"]}>654</div>
+          <div className={classess["footer-header-info"]}>
+            <AccordionMenu />
+          </div>
         </div>
       </footer>
     </main>

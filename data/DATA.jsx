@@ -79,3 +79,9 @@ export const Features_Price = [
 export const Constant = [
   { id: 1, GR: "Kategorien für Dienstleistungen und Preise" },
 ];
+export const ServicesPrice = [
+  { id: "all", title: "Alle Dienstleistungen" },
+  { id: "office", title: "Büroservice" },
+  { id: "print", title: "Druckservice" },
+  { id: "scan", title: "Scan & Archivierung" },
+];

@@ -14,8 +14,8 @@ export default function PriceFormDetect() {
             type="text"
             id="activate"
             name="activate"
-            value={""}
-            onChange={""}
+            // value={""}
+            // onChange={""}
             required
           />
         </div>
@@ -27,8 +27,8 @@ export default function PriceFormDetect() {
             type="text"
             id="activate"
             name="activate"
-            value={""}
-            onChange={""}
+            // value={""}
+            // onChange={""}
             required
           />
         </div>
@@ -40,8 +40,8 @@ export default function PriceFormDetect() {
             type="number"
             id="activate"
             name="activate"
-            value={""}
-            onChange={""}
+            // value={""}
+            // onChange={""}
             required
           />
         </div>
@@ -55,8 +55,8 @@ export default function PriceFormDetect() {
             type="text"
             id="activate"
             name="activate"
-            value={""}
-            onChange={""}
+            // value={""}
+            // onChange={""}
             required
           />
         </div>
