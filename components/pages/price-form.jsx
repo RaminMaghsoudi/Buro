@@ -53,9 +53,18 @@ export default async function PriceForm({ encodedSlug }) {
         <div className={classess["bodi-form"]}>
           <PriceFormDetect />
         </div>
-        {/* <div className={classess["bodi-button"]}></div> */}
       </section>
-      <footer className={classess.footer}>{/* Footer content */}</footer>
+      <footer className={classess.footer}>
+        <div className={classess["footer-header"]}>
+          <div className={classess["footer-header-title"]}>
+            <Image src={Edit} alt="bearbeiten" width={35} height={35} />
+            <h1 className={classess["footer-header-title-text"]}>
+              Aktuelle Preisliste
+            </h1>
+          </div>
+          <div className={classess["footer-header-info"]}>654</div>
+        </div>
+      </footer>
     </main>
   );
 }
