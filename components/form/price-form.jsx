@@ -7,7 +7,7 @@ export default function PriceFormDetect() {
     <form id="preis-form" action={""}>
       <div className={classess["bodi-form-up"]}>
         <div className={classess["input-wrap"]}>
-          <strong>Die Aktivität.</strong>
+          <strong>Leistung.</strong>
           <input
             className={classess.input}
             placeholder="Bitte geben Sie den Namen der Aktivität ein."
@@ -20,7 +20,7 @@ export default function PriceFormDetect() {
           />
         </div>
         <div className={classess["input-wrap"]}>
-          <strong>Die Art der Aktivität</strong>
+          <strong>Leistungsart.</strong>
           <input
             className={classess.input}
             placeholder="Bitte geben Sie die Art der Aktivität an."
@@ -33,7 +33,7 @@ export default function PriceFormDetect() {
           />
         </div>
         <div className={classess["input-wrap"]}>
-          <strong>Den Stückpreis.</strong>
+          <strong>Preis.</strong>
           <input
             className={classess.input}
             placeholder="Geben Sie den Stückpreis an."
@@ -48,7 +48,7 @@ export default function PriceFormDetect() {
       </div>
       <div className={classess["bodi-form-down"]}>
         <div className={classess["input-wrap-description"]}>
-          <strong>Erklärung.</strong>
+          <strong>Beschreibung.</strong>
           <textarea
             className={classess.textarea}
             placeholder="Falls du eine Erklärung hast, füge sie hinzu."

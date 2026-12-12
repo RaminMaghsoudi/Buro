@@ -6,7 +6,7 @@ import { ServicesPrice } from "@/data/DATA";
 import { IoChevronDownOutline } from "react-icons/io5";
 
 export default function AccordionMenu() {
-  const [isOpen, setIsOpen] = useState(true);
+  const [isOpen, setIsOpen] = useState(false);
   const filterRef = useRef(null);
   const [selectedService, setSelectedService] = useState(
     ServicesPrice[0].title,
