@@ -7,6 +7,7 @@ import Image from "next/image";
 import { BsExclamationLg } from "react-icons/bs";
 import PriceFormDetect from "../form/price-form";
 import AccordionMenu from "../menu/accordion-menu";
+import PriceTable from "../table/price-table";
 
 export default async function PriceForm({ encodedSlug }) {
   return (
@@ -68,32 +69,7 @@ export default async function PriceForm({ encodedSlug }) {
             <AccordionMenu />
           </div>
         </div>
-        <div className={classess["footer-table"]}>
-          <table className={classess.table}>
-            <thead>
-              <tr>
-                <th className={classess.number}>#</th>
-                <th className={classess["table-title"]}>Leistung.</th>
-                <th className={classess["table-subtitle"]}>Leistungsart.</th>
-                <th className={classess["table-price"]}>Preis.</th>
-                <th className={classess["table-desc"]}>Beschreibung.</th>
-                <th className={classess["table-status"]}>Status</th>
-                <th className={classess["table-activity"]}>Aktionen</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td className={classess.number}>#</td>
-                <td className={classess["table-title"]}>Leistung.</td>
-                <td className={classess["table-subtitle"]}>Leistungsart.</td>
-                <td className={classess["table-price"]}>Preis.</td>
-                <td className={classess["table-desc"]}>Beschreibung.</td>
-                <td className={classess["table-status"]}>Status</td>
-                <td className={classess["table-activity"]}>Aktionen</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <PriceTable />
       </footer>
     </main>
   );

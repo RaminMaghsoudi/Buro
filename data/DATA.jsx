@@ -85,3 +85,56 @@ export const ServicesPrice = [
   { id: "print", title: "Druckservice" },
   { id: "scan", title: "Scan & Archivierung" },
 ];
+export const records = [
+  {
+    id: 1,
+    service: "Erstellung eines Benutzerkontos",
+    type: "Online-Dienstleistung",
+    price: "450.000",
+    description: "Erstellung und Aktivierung eines neuen Benutzerkontos.",
+    status: "Aktiv",
+  },
+  {
+    id: 2,
+    service: "Druck und Kopie",
+    type: "Druckservice",
+    price: "15.000",
+    description: "Drucken von Dokumenten in Farbe oder Schwarz-Weiß.",
+    status: "Aktiv",
+  },
+  {
+    id: 3,
+    service: "Terminvereinbarung",
+    type: "Online-Dienstleistung",
+    price: "59.000",
+    description:
+      "Online-Terminvereinbarung inklusive Prüfung der Kundendaten und Ausdruck der Bestätigung.",
+    status: "Aktiv",
+  },
+  {
+    id: 4,
+    service: "Dokumentenbearbeitung",
+    type: "Büroservice",
+    price: "120.000",
+    description:
+      "Bearbeitung, Formatierung und Vorbereitung verschiedener Dokumente.",
+    status: "Inaktiv",
+  },
+  {
+    id: 5,
+    service: "Dateikonvertierung",
+    type: "Computer-Service",
+    price: "35.000",
+    description:
+      "Konvertierung verschiedener Dateiformate. Bei Bedarf werden die Dateien zusätzlich geprüft, optimiert und für den Druck vorbereitet.",
+    status: "Aktiv",
+  },
+  {
+    id: 6,
+    service: "Antragsbearbeitung",
+    type: "Büroservice",
+    price: "200.000",
+    description: "Ausfüllen und Überprüfung von Verwaltungsformularen.",
+    status: "Aktiv",
+  },
+];
