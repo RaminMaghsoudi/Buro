@@ -1,35 +1,55 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import classess from "./accordion-menu.module.css";
 import { ServicesPrice } from "@/data/DATA";
 import { IoChevronDownOutline } from "react-icons/io5";
 
 export default function AccordionMenu() {
-  const [selectedService, setSelectedService] = useState("all");
+  const [isOpen, setIsOpen] = useState(true);
+  const filterRef = useRef(null);
+  const [selectedService, setSelectedService] = useState(
+    ServicesPrice[0].title,
+  );
+  useEffect(() => {
+    const handleOutsideClick = (event) => {
+      if (filterRef.current && !filterRef.current.contains(event.target)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", handleOutsideClick);
+    return () => {
+      document.removeEventListener("pointerdown", handleOutsideClick);
+    };
+  }, []);
 
   return (
-    <div className={classess["table-filters"]}>
-      <span>{selectedService}</span>
-      <IoChevronDownOutline className={classess.down} />
-      {/* <select
-        value={selectedService}
-        onChange={(e) => setSelectedService(e.target.value)}
-        className={classess["service-select"]}
-      >
-        {services.map((service) => (
-          <option key={service.id} value={service.id}>
-            {service.title}
-          </option>
-        ))}
-      </select> */}
-      <div className={classess["table-filters-sub"]}>
-        {ServicesPrice.map((service) => (
-          <div key={service.id} className={classess.sub}>
-            {service.title}
-          </div>
-        ))}
+    <div
+      className={classess["table-filters"]}
+      onClick={() => setIsOpen(!isOpen)}
+      ref={filterRef}
+    >
+      <div className={classess["table-filters-title"]}>{selectedService}</div>
+      <div className={classess["table-filters-icon"]}>
+        <IoChevronDownOutline className={classess.down} />
       </div>
+      {isOpen && (
+        <div className={classess["table-filters-sub"]}>
+          {ServicesPrice.map((service) => (
+            <div
+              key={service.id}
+              className={
+                selectedService === service.title
+                  ? `${classess.sub} ${classess.active}`
+                  : classess.sub
+              }
+              onClick={() => setSelectedService(service.title)}
+            >
+              <span>{service.title}</span>
+            </div>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
