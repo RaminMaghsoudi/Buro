@@ -16,7 +16,7 @@ export default async function PriceForm({ encodedSlug }) {
         <div className={classess["header-title"]}>
           <div className={classess["header-title-line"]}></div>
           <div className={classess["header-title-text"]}>
-            <h1 className={classess["header-title-title"]}>Preis</h1>
+            <h1 className={classess["header-title-title"]}>Newun Preis</h1>
             <p className={classess["header-title-subtitle"]}>
               Verwalten und bearbeiten Sie Ihre Dienstleistungspreise.
             </p>

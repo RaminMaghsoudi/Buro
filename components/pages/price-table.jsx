@@ -1,17 +1,20 @@
 import classess from "./price-table.module.css";
 import { IoSearchOutline } from "react-icons/io5";
 import { FaRegBell } from "react-icons/fa";
+import Edit from "@/assets/images/edit.png";
+import Image from "next/image";
+import AccordionPriceCategories from "../menu/accordion-price-categories";
 
 export default function PriceTable({ encodedSlug }) {
   return (
     <main className={classess.wrapper}>
       <header className={classess.header}>
         <div className={classess["header-title"]}>
-          <div className={classess["header-title-line"]}></div>
+          <Image src={Edit} alt="bearbeiten" width={35} height={35} />
           <div className={classess["header-title-text"]}>
             <h1 className={classess["header-title-title"]}>Preis</h1>
             <p className={classess["header-title-subtitle"]}>
-              Verwalten und bearbeiten Sie Ihre Dienstleistungspreise.
+              Verwalten Sie Ihre Preise, Artikel und Kategorien.
             </p>
           </div>
         </div>
@@ -30,11 +33,9 @@ export default function PriceTable({ encodedSlug }) {
           </div>
         </div>
       </header>
-      <section
-        className={classess.bodi}
-        aria-label="Dienstleistungspreise"
-      ></section>
-      <footer className={classess.footer}></footer>
+      <header className={classess.subheader}>
+        <AccordionPriceCategories />
+      </header>
     </main>
   );
 }
