@@ -8,7 +8,7 @@
 }
 .grid {
   display: grid;
-  grid-template-columns: 3% 19% 28% 9% 25% 9% 7%;
+  grid-template-columns: 3% 15% 28% 6% 36% 7% 5%;
   width: 100%;
   align-items: stretch;
 }
@@ -25,7 +25,7 @@
   min-width: 0;
 }
 .scrollArea {
-  max-height: 196px;
+  max-height: 175px;
   overflow-y: auto;
   overflow-x: auto;
   scrollbar-width: none; /* Firefox */
@@ -41,9 +41,9 @@
   background: #fff;
   transition: background 0.2s ease;
 }
-.tableRow:last-child {
+/* .tableRow:last-child {
   border-bottom: none;
-}
+} */
 .tableRow:hover {
   background: #fafbfc;
 }
@@ -56,9 +56,9 @@
   border-right: 1px solid #eceef4;
   overflow-wrap: anywhere;
 }
-.tableRow > div:last-child {
+/* .tableRow > div:last-child {
   border-right: none;
-}
+} */
 .number {
   justify-content: center;
   border-left: 1px solid #eceef4;
@@ -88,8 +88,8 @@
 }
 .actions {
   justify-content: center;
-  gap: 7px;
-  border-right: 1px solid #09267c;
+  gap: 3px;
+  align-items: center;
 }
 .actions button {
   border: none;
