@@ -104,3 +104,12 @@
   flex-direction: row;
   align-items: center;
 }
+.bodi {
+  width: 100%;
+  height: calc(100vh - 190px);
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+.bodi::-webkit-scrollbar {
+  display: none;
+}

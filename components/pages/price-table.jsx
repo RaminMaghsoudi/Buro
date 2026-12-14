@@ -3,7 +3,8 @@ import { IoSearchOutline } from "react-icons/io5";
 import { FaRegBell } from "react-icons/fa";
 import Edit from "@/assets/images/edit.png";
 import Image from "next/image";
-import AccordionPriceCategories from "../menu/accordion-price-categories";
+import PriceListCategories from "../menu/price-list-categories";
+import PriceListSort from "../menu/price-list-sort";
 
 export default function PriceTable({ encodedSlug }) {
   return (
@@ -34,8 +35,10 @@ export default function PriceTable({ encodedSlug }) {
         </div>
       </header>
       <header className={classess.subheader}>
-        <AccordionPriceCategories />
+        <PriceListCategories />
+        <PriceListSort />
       </header>
+      <section className={classess.bodi}></section>
     </main>
   );
 }

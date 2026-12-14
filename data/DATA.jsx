@@ -138,3 +138,7 @@ export const records = [
     status: "Aktiv",
   },
 ];
+export const ServicesSort = [
+  { id: "1", title: "Nach Name" },
+  { id: "2", title: "Nach Datum" },
+];
