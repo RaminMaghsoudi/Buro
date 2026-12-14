@@ -1,0 +1,9 @@
+.SettingPage {
+  width: calc(100% - 51px);
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  overflow: hidden;
+}

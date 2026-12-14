@@ -1,5 +1,5 @@
 import classess from "./page.module.css";
-import PriceSidebar from "@/components/header/price-sidebar";
+import PriceSidebar from "@/components/sidebar/price-sidebar";
 
 export const metadata = {
   title: "Price List | Büro Automation",

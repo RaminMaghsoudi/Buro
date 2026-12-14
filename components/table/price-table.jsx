@@ -2,7 +2,7 @@ import { records } from "@/data/DATA";
 import styles from "./price-table.module.css";
 import { IoMdCheckmark } from "react-icons/io";
 
-export default function PriceTable() {
+export default function PriceTables({ status }) {
   return (
     <div className={styles.container}>
       <div className={`${styles.grid} ${styles.tableHeader}`}>
@@ -14,7 +14,13 @@ export default function PriceTable() {
         <div>Status</div>
         <div>Aktionen</div>
       </div>
-      <div className={styles.scrollArea}>
+      <div
+        className={
+          status === 1
+            ? styles.scrollArea
+            : `${styles.scrollAreastatus} ${styles.scrollArea}`
+        }
+      >
         {records.map((item, index) => (
           <div className={`${styles.grid} ${styles.tableRow}`} key={item.id}>
             <div className={styles.number}>{index + 1}</div>
@@ -28,7 +34,7 @@ export default function PriceTable() {
                   item.status === "Aktiv" ? styles.active : styles.inactive
                 }
               >
-                <IoMdCheckmark className={styles.IoMdCheckmark}/>
+                <IoMdCheckmark className={styles.IoMdCheckmark} />
                 {item.status}
               </span>
             </div>

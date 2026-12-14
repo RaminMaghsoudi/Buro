@@ -7,7 +7,6 @@
   justify-content: flex-start;
   overflow-y: scroll;
   scrollbar-width: none;
-  background-color: aqua;
 }
 .rechnungenPage::-webkit-scrollbar {
   display: none;

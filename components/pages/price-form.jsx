@@ -7,7 +7,7 @@ import Image from "next/image";
 import { BsExclamationLg } from "react-icons/bs";
 import PriceFormDetect from "../form/price-form";
 import AccordionMenu from "../menu/accordion-menu";
-import PriceTable from "../table/price-table";
+import PriceTables from "../table/price-table";
 
 export default async function PriceForm({ encodedSlug }) {
   return (
@@ -69,7 +69,7 @@ export default async function PriceForm({ encodedSlug }) {
             <AccordionMenu />
           </div>
         </div>
-        <PriceTable />
+        <PriceTables status={0} />
       </footer>
     </main>
   );

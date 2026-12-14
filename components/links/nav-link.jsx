@@ -14,7 +14,7 @@ export default function Navlink() {
         return (
           <Link
             key={href}
-            href={id !== 6 ? href : ""}
+            href={href}
             className={classess["main-header-link"]}
             aria-label={label}
             data-tooltip={label}

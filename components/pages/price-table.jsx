@@ -5,6 +5,11 @@ import Edit from "@/assets/images/edit.png";
 import Image from "next/image";
 import PriceListCategories from "../menu/price-list-categories";
 import PriceListSort from "../menu/price-list-sort";
+import { GoEye } from "react-icons/go";
+import { GoEyeClosed } from "react-icons/go";
+import PriceTables from "../table/price-table";
+import { GoDatabase } from "react-icons/go";
+import { TfiMenuAlt } from "react-icons/tfi";
 
 export default function PriceTable({ encodedSlug }) {
   return (
@@ -38,7 +43,86 @@ export default function PriceTable({ encodedSlug }) {
         <PriceListCategories />
         <PriceListSort />
       </header>
-      <section className={classess.bodi}></section>
+      <section className={classess.bodi}>
+        <div className={classess.items}>
+          <div className={classess["items-header"]}>
+            <div className={classess["items-header-title"]}>
+              <div className={classess.GoEye}>
+                <GoEye size={22} />
+              </div>
+              <h1 className={classess["items-header-title-text"]}>
+                Aktuelle Preisliste
+              </h1>
+            </div>
+            <div className={classess["items-header-total"]}>
+              <div className={classess["total-items"]}>
+                <div className={classess.TfiMenuAlt}>
+                  <TfiMenuAlt />
+                </div>
+                <div className={classess["total-items-text"]}>
+                  <span className={classess["total-items-text-up"]}>
+                    Anzahl der Artikel
+                  </span>
+                  <span className={classess["total-items-text-down"]}>24</span>
+                </div>
+              </div>
+              <div className={classess["total-value"]}>
+                <div className={classess.GoDatabase}>
+                  <GoDatabase />
+                </div>
+                <div className={classess["total-value-text"]}>
+                  <span className={classess["total-value-text-up"]}>
+                    Gesamtwert
+                  </span>
+                  <span className={classess["total-value-text-down"]}>
+                    895,000 T
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <PriceTables status={1} />
+        </div>
+        <div className={classess.items}>
+          <div className={classess["items-header"]}>
+            <div className={classess["items-header-title"]}>
+              <div className={classess.GoEye}>
+                <GoEye size={22} />
+              </div>
+              <h1 className={classess["items-header-title-text"]}>
+                Aktuelle Preisliste
+              </h1>
+            </div>
+            <div className={classess["items-header-total"]}>
+              <div className={classess["total-items"]}>
+                <div className={classess.TfiMenuAlt}>
+                  <TfiMenuAlt />
+                </div>
+                <div className={classess["total-items-text"]}>
+                  <span className={classess["total-items-text-up"]}>
+                    Anzahl der Artikel
+                  </span>
+                  <span className={classess["total-items-text-down"]}>24</span>
+                </div>
+              </div>
+              <div className={classess["total-value"]}>
+                <div className={classess.GoDatabase}>
+                  <GoDatabase />
+                </div>
+                <div className={classess["total-value-text"]}>
+                  <span className={classess["total-value-text-up"]}>
+                    Gesamtwert
+                  </span>
+                  <span className={classess["total-value-text-down"]}>
+                    895,000 T
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <PriceTables status={1} />
+        </div>
+      </section>
     </main>
   );
 }
