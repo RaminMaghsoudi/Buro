@@ -1,6 +1,7 @@
 import MainHeader from "@/components/header/main-header";
 import "./globals.css";
 import { Box } from "@mui/material";
+import Provider from "@/components/context/Context";
 
 // export const metadata = {
 //   title: "Meals - Create Next App",
@@ -27,10 +28,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <Box className="Wrapper">
-          <MainHeader />
-          {children}
-        </Box>
+        <Provider>
+          <Box className="Wrapper">
+            <MainHeader />
+            {children}
+          </Box>
+        </Provider>
       </body>
     </html>
   );

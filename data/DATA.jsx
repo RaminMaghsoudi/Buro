@@ -9,6 +9,11 @@ import { GoChecklist } from "react-icons/go";
 import { TfiTimer } from "react-icons/tfi";
 import { CgMenuGridO } from "react-icons/cg";
 import { FaChevronRight } from "react-icons/fa6";
+import { GrLanguage } from "react-icons/gr";
+import { FaRegBell } from "react-icons/fa";
+import { IoColorPaletteOutline } from "react-icons/io5";
+import { LuShieldCheck } from "react-icons/lu";
+import { IoInformationCircleOutline } from "react-icons/io5";
 
 export const menuItems = [
   {
@@ -145,4 +150,36 @@ export const records = [
 export const ServicesSort = [
   { id: "1", title: "Nach Name" },
   { id: "2", title: "Nach Datum" },
+];
+export const Setting = [
+  {
+    id: 1,
+    icon: GrLanguage,
+    title: "Sprache ändern",
+    description: "Wählen Sie Ihre gewünschte Sprache aus.",
+  },
+  {
+    id: 2,
+    icon: FaRegBell,
+    title: "Benachrichtigungen",
+    description: "Verwalten Sie Ihre Benachrichtigungseinstellungen.",
+  },
+  {
+    id: 3,
+    icon: IoColorPaletteOutline,
+    title: "Darstellung",
+    description: "Passen Sie das Erscheinungsbild an.",
+  },
+  {
+    id: 4,
+    icon: LuShieldCheck,
+    title: "Datenschutz",
+    description: "Ihre Daten und Privatsphäre.",
+  },
+  {
+    id: 5,
+    icon: IoInformationCircleOutline,
+    title: "Über die Anwendung",
+    description: "Version, Informationen und mehr.",
+  },
 ];

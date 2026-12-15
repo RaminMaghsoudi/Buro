@@ -1,22 +1,36 @@
 "use client";
 
-import { Constant, Features_Price } from "@/data/DATA";
-import DIV from "../motion/DIV";
+import SideBar from "./side-bar";
+import { useContext } from "react";
+import { Context } from "../context/Context";
 import classess from "./setting-sidebar.module.css";
+import { Setting } from "@/data/DATA";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { IoChevronDownOutline } from "react-icons/io5";
 
 export default function SettingSidebar() {
-  const path = usePathname();
-  const decodedpath = decodeURIComponent(path);
+  const { decodedpath } = useContext(Context);
 
   return (
-    <nav className={classess.Sidebar} aria-label={Constant[0].GR}>
-      <DIV
-        initial={{ width: 0, opacity: 0 }}
-        animate={{ width: 220, opacity: 1 }}
-        transition={{ duration: 0.7, ease: "easeInOut" }}
-      ></DIV>
-    </nav>
+    <SideBar decodedpath={decodedpath}>
+      <div className={classess["header-search"]}></div>
+      {Setting.map((item) => {
+        const Icon = item.icon;
+        const isActive = item.title === decodedpath.split("/")[2];
+        return (
+          <Link
+            href={`${item.href}/${item.title}`}
+            key={item.id}
+            className={`${classess.wrapper} ${isActive ? classess.active : ""}`}
+          >
+            <Icon className={classess.Icon} size={18} />
+            <span key={item.id} className={classess.title}>
+              {item.title}
+            </span>
+            <IoChevronDownOutline className={classess.Icon} size={10} />
+          </Link>
+        );
+      })}
+    </SideBar>
   );
 }
