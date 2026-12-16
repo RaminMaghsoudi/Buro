@@ -32,12 +32,10 @@ export default function PricePage() {
               <div className={classess.icon}>
                 <Icon />
               </div>
-
               <div className={classess.content}>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
               </div>
-
               <span className={classess.arrow}>↗</span>
             </Link>
           );

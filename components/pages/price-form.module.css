@@ -61,7 +61,7 @@
   justify-content: center;
 }
 .header-title-title {
-  font-family: CB;
+  font-family: CL;
   font-size: 1.3rem;
   margin-left: 10px;
   color: #060a30;
@@ -205,4 +205,14 @@
   font-size: 1.1rem;
   margin-left: 10px;
   color: #060a30;
+}
+.emptyText {
+  font-family: CB;
+  font-size: 1.2rem;
+}
+.emptysubText1,
+.emptysubText2 {
+  color: #3f4862;
+  font-family: CL;
+  font-size: 0.8rem;
 }

@@ -3,6 +3,7 @@ import { FaRegBell } from "react-icons/fa";
 import { IoSearchOutline } from "react-icons/io5";
 import Edit from "@/assets/images/edit.png";
 import list from "@/assets/images/list.png";
+import empty from "@/assets/images/empty.jpg";
 import Image from "next/image";
 import { BsExclamationLg } from "react-icons/bs";
 import PriceFormDetect from "../form/price-form";
@@ -69,7 +70,15 @@ export default async function PriceForm({ encodedSlug }) {
             <AccordionMenu />
           </div>
         </div>
-        <PriceTables status={0} />
+        <Image src={empty} alt="Empty" width={120} height={76} />
+        <span className={classess.emptyText}>Keine Preisliste vorhanden</span>
+        <span className={classess.emptysubText1}>
+          Sie haben noch keine aktuelle Preisliste gespeichert.
+        </span>
+        <span className={classess.emptysubText2}>
+          Fügen Sie jetzt eine neue Preisliste hinzum, um loszulegen.
+        </span>
+        {/* <PriceTables status={0} /> */}
       </footer>
     </main>
   );
