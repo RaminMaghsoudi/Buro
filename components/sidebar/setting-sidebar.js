@@ -20,7 +20,7 @@ export default function SettingSidebar() {
           <Link
             href={`/einstellungen/${item.title}`}
             key={item.id}
-            className={classess.wrapper}
+            className={`${classess.wrapper} ${isActive ? classess.active : ""}`}
           >
             <div className={classess.mainicon}>
               <div className={classess.mi}>
@@ -43,33 +43,7 @@ export default function SettingSidebar() {
           </Link>
         );
       })}
-      {/* <div className={classess["header-search"]}></div>
-      {Setting.map((item) => {
-        const Icon = item.icon;
-        const isActive = item.title === decodedpath.split("/")[2];
-        return (
-          <Link
-            href={`${item.href}/${item.title}`}
-            key={item.id}
-            className={`${classess.wrapper} ${isActive ? classess.active : ""}`}
-          >
-            <div className={classess.mainIcon}>
-              <Icon
-                className={classess.mainicon}
-                size={item.id === 1 ? 15 : 18}
-              />
-            </div>
-            <div className={classess.main}>
-              <span key={item.id} className={classess.title}>
-                {item.title}
-              </span>
-            </div>
-            <div className={classess.subIcon}>
-              <IoChevronDownOutline className={classess.subicon} size={10} />
-            </div>
-          </Link>
-        );
-      })} */}
+     
     </SideBar>
   );
 }

@@ -66,72 +66,9 @@
 .active:hover {
   background-color: #d1e9ec;
 }
-/* .header-search {
-  width: 220px;
-  min-height: 50px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-}
-.wrapper {
-  display: flex;
-  flex-direction: row;
-  margin-left: 10px;
-  width: 200px;
-  min-height: 35px;
-  align-items: center;
-  border-radius: 8px;
-  transition: 0.5s;
-  cursor: pointer;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  margin-bottom: 8px;
-  border: 1px solid #dddfe2;
-}
-.wrapper:not(.active):hover {
-  background-color: rgb(229, 229, 229, 0.4);
-}
-.active {
-  background-color: #d1e9ec;
-}
-.active:hover {
-  background-color: #d1e9ec;
-}
-.title {
-  color: rgb(70, 70, 70);
-  font-family: CL;
-  font-size: 0.9rem;
-}
-.active .title {
-  color: #276d85;
-}
-.mainIcon,
-.subIcon {
-  width: 26px;
-  min-height: 26px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background-color: #def3fa;
-  border-radius: 50%;
-  margin-left: 4px;
-  margin-right: 4px;
-}
-.mainicon,
-.subicon {
-  color: #027f98;
-}
-.active .mainicon,
-.active .subicon {
+.active .IoChevronDownOutline {
   color: #06838d;
 }
-.main {
-  width: 130px;
-  min-height: 35px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-} */
+.active .mi {
+  background-color: #d1e9ec;
+}
