@@ -9,7 +9,10 @@ export default function SideBar({ children, decodedpath }) {
     <nav className={classess.Sidebar} aria-label={Constant[0].GR}>
       <DIV
         initial={{ width: 0, opacity: 0 }}
-        animate={{ width: 220, opacity: 1 }}
+        animate={{
+          width: decodedpath === "/einstellungen" ? 400 : 220,
+          opacity: 1,
+        }}
         transition={{ duration: 0.7, ease: "easeInOut" }}
       >
         {children}

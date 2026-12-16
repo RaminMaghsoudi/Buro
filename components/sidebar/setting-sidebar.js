@@ -13,7 +13,37 @@ export default function SettingSidebar() {
 
   return (
     <SideBar decodedpath={decodedpath}>
-      <div className={classess["header-search"]}></div>
+      {Setting.map((item) => {
+        const Icon = item.icon;
+        const isActive = item.title === decodedpath.split("/")[2];
+        return (
+          <Link
+            href={`/einstellungen/${item.title}`}
+            key={item.id}
+            className={classess.wrapper}
+          >
+            <div className={classess.mainicon}>
+              <div className={classess.mi}>
+                <Icon
+                  className={classess.Icon}
+                  size={item.id === 3 || item.id === 5 ? 20 : 18}
+                />
+              </div>
+            </div>
+            <div className={classess.main}>
+              <span className={classess.title}>{item.title}</span>
+              <span className={classess.description}>{item.description}</span>
+            </div>
+            <div className={classess.subicon}>
+              <IoChevronDownOutline
+                className={classess.IoChevronDownOutline}
+                size={12}
+              />
+            </div>
+          </Link>
+        );
+      })}
+      {/* <div className={classess["header-search"]}></div>
       {Setting.map((item) => {
         const Icon = item.icon;
         const isActive = item.title === decodedpath.split("/")[2];
@@ -23,14 +53,23 @@ export default function SettingSidebar() {
             key={item.id}
             className={`${classess.wrapper} ${isActive ? classess.active : ""}`}
           >
-            <Icon className={classess.Icon} size={18} />
-            <span key={item.id} className={classess.title}>
-              {item.title}
-            </span>
-            <IoChevronDownOutline className={classess.Icon} size={10} />
+            <div className={classess.mainIcon}>
+              <Icon
+                className={classess.mainicon}
+                size={item.id === 1 ? 15 : 18}
+              />
+            </div>
+            <div className={classess.main}>
+              <span key={item.id} className={classess.title}>
+                {item.title}
+              </span>
+            </div>
+            <div className={classess.subIcon}>
+              <IoChevronDownOutline className={classess.subicon} size={10} />
+            </div>
           </Link>
         );
-      })}
+      })} */}
     </SideBar>
   );
 }

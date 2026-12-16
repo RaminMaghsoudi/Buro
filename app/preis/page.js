@@ -9,7 +9,7 @@ export default function PricePage() {
       animate={{ width: "calc(100% - 220px)" }}
       transition={{ duration: 0.7, ease: "easeInOut" }}
     >
-      MainBar
+      MainBar100
     </DIV>
   );
 }
