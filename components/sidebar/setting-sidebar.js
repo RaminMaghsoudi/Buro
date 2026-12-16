@@ -7,12 +7,17 @@ import classess from "./setting-sidebar.module.css";
 import { Setting } from "@/data/DATA";
 import Link from "next/link";
 import { IoChevronDownOutline } from "react-icons/io5";
+import { IoSettingsOutline } from "react-icons/io5";
 
 export default function SettingSidebar() {
   const { decodedpath } = useContext(Context);
 
   return (
     <SideBar decodedpath={decodedpath}>
+      <div className={classess["header-search"]}>
+        <IoSettingsOutline className={classess.IoSettingsOutline} size={25} />
+        <span className={classess.maintitle}>Einstellungen</span>
+      </div>
       {Setting.map((item) => {
         const Icon = item.icon;
         const isActive = item.title === decodedpath.split("/")[2];
@@ -43,7 +48,6 @@ export default function SettingSidebar() {
           </Link>
         );
       })}
-     
     </SideBar>
   );
 }
