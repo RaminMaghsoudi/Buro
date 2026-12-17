@@ -9,7 +9,7 @@ import { BsExclamationLg } from "react-icons/bs";
 import PriceFormDetect from "../form/price-form";
 import AccordionMenu from "../menu/accordion-menu";
 import PriceTables from "../table/price-table";
-import { getAllPrices } from "../../lib/actions";
+import { getAllPrices } from "../../lib/preactions";
 
 export default async function PriceForm({ encodedSlug }) {
   const GetAllPrices = await getAllPrices();

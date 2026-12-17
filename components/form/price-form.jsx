@@ -1,10 +1,16 @@
+"use client";
+
 import classess from "./price-form.module.css";
 import { RiLoopRightFill } from "react-icons/ri";
 import { IoSaveSharp } from "react-icons/io5";
+import { useActionState } from "react";
+import { SavePrice } from "@/lib/actions";
 
 export default function PriceFormDetect() {
+  const [state, formAction] = useActionState(SavePrice, { message: null });
+
   return (
-    <form id="preis-form" action={""}>
+    <form id="preis-form" action={formAction}>
       <div className={classess["bodi-form-up"]}>
         <div className={classess["input-wrap"]}>
           <strong>Leistung.</strong>
@@ -12,10 +18,8 @@ export default function PriceFormDetect() {
             className={classess.input}
             placeholder="Bitte geben Sie den Namen der Aktivität ein."
             type="text"
-            id="activate"
-            name="activate"
-            // value={""}
-            // onChange={""}
+            id="service"
+            name="service"
             required
           />
         </div>
@@ -25,10 +29,8 @@ export default function PriceFormDetect() {
             className={classess.input}
             placeholder="Bitte geben Sie die Art der Aktivität an."
             type="text"
-            id="activate"
-            name="activate"
-            // value={""}
-            // onChange={""}
+            id="service_type"
+            name="service_type"
             required
           />
         </div>
@@ -38,10 +40,8 @@ export default function PriceFormDetect() {
             className={classess.input}
             placeholder="Geben Sie den Stückpreis an."
             type="number"
-            id="activate"
-            name="activate"
-            // value={""}
-            // onChange={""}
+            id="pricevalue"
+            name="pricevalue"
             required
           />
         </div>
@@ -53,14 +53,25 @@ export default function PriceFormDetect() {
             className={classess.textarea}
             placeholder="Falls du eine Erklärung hast, füge sie hinzu."
             type="text"
-            id="activate"
-            name="activate"
-            // value={""}
-            // onChange={""}
+            id="description"
+            name="description"
             required
           />
         </div>
+        <input type="hidden" id="slug" name="slug" required />
+        <input
+          type="hidden"
+          id="instructions"
+          name="instructions"
+          required
+          value="1"
+        />
+        <input type="hidden" id="creator" name="creator" required value="1" />
+        <input type="hidden" id="image" name="image" required value="1" />
+        <input type="hidden" id="date" name="date" required value="1" />
+        <input type="hidden" id="detailes" name="detailes" required value="1" />
       </div>
+      {state.message && <p>{state.message}</p>}
       <div className={classess["bodi-form-botton"]}>
         <button className={classess.reset}>
           <RiLoopRightFill size={16} />

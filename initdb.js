@@ -5,15 +5,16 @@ db.prepare(
   `
    CREATE TABLE IF NOT EXISTS price (
        id INTEGER PRIMARY KEY AUTOINCREMENT,
-       slug TEXT NOT NULL UNIQUE,
+       slug TEXT NOT NULL,
        service TEXT NOT NULL,
        service_type TEXT NOT NULL,
-       description TEXT NOT NULL,
-       instructions TEXT NOT NULL,
+       pricevalue INTEGER NOT NULL,
+       description TEXT,
+       instructions TEXT,
        creator TEXT NOT NULL,
-       image TEXT NOT NULL,
+       image TEXT,
        date TEXT NOT NULL,
-       detailes TEXT NOT NULL
+       detailes TEXT
     )
 `,
 ).run();
@@ -24,6 +25,7 @@ async function initData() {
          @slug,
          @service,
          @service_type,
+         @pricevalue,
          @description,
          @instructions,
          @creator,
