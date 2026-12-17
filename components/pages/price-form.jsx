@@ -9,8 +9,11 @@ import { BsExclamationLg } from "react-icons/bs";
 import PriceFormDetect from "../form/price-form";
 import AccordionMenu from "../menu/accordion-menu";
 import PriceTables from "../table/price-table";
+import { getAllPrices } from "../../lib/actions";
 
 export default async function PriceForm({ encodedSlug }) {
+  const GetAllPrices = await getAllPrices();
+
   return (
     <main className={classess.wrapper}>
       <header className={classess.header}>
@@ -70,15 +73,22 @@ export default async function PriceForm({ encodedSlug }) {
             <AccordionMenu />
           </div>
         </div>
-        <Image src={empty} alt="Empty" width={120} height={76} />
-        <span className={classess.emptyText}>Keine Preisliste vorhanden</span>
-        <span className={classess.emptysubText1}>
-          Sie haben noch keine aktuelle Preisliste gespeichert.
-        </span>
-        <span className={classess.emptysubText2}>
-          Fügen Sie jetzt eine neue Preisliste hinzum, um loszulegen.
-        </span>
-        {/* <PriceTables status={0} /> */}
+        {GetAllPrices.length === 0 ? (
+          <>
+            <Image src={empty} alt="Empty" width={120} height={76} />
+            <span className={classess.emptyText}>
+              Keine Preisliste vorhanden
+            </span>
+            <span className={classess.emptysubText1}>
+              Sie haben noch keine aktuelle Preisliste gespeichert.
+            </span>
+            <span className={classess.emptysubText2}>
+              Fügen Sie jetzt eine neue Preisliste hinzum, um loszulegen.
+            </span>
+          </>
+        ) : (
+          <PriceTables status={0} />
+        )}
       </footer>
     </main>
   );
