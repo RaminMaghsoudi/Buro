@@ -6,7 +6,7 @@ import { IoSaveSharp } from "react-icons/io5";
 import { useActionState, useState } from "react";
 import { SavePrice } from "@/lib/actions";
 
-export default function PriceFormDetect() {
+export default function PriceFormDetect({ encodedSlug }) {
   const [state, formAction] = useActionState(SavePrice, { message: null });
   const [priceValue, setPriceValue] = useState("");
 
@@ -66,7 +66,13 @@ export default function PriceFormDetect() {
             name="description"
           />
         </div>
-        <input type="hidden" id="slug" name="slug" value="" />
+        <input
+          type="hidden"
+          id="slug"
+          name="slug"
+          required
+          value={encodedSlug}
+        />
         <input type="hidden" id="instructions" name="instructions" value="" />
         <input type="hidden" id="creator" name="creator" value="" />
         <input type="hidden" id="image" name="image" value="" />
