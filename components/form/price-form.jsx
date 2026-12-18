@@ -3,14 +3,20 @@
 import classess from "./price-form.module.css";
 import { RiLoopRightFill } from "react-icons/ri";
 import { IoSaveSharp } from "react-icons/io5";
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { SavePrice } from "@/lib/actions";
 
 export default function PriceFormDetect() {
   const [state, formAction] = useActionState(SavePrice, { message: null });
+  const [priceValue, setPriceValue] = useState("");
+
+  const handlePriceChange = (e) => {
+    const value = e.target.value.replace(/\D/g, "");
+    setPriceValue(value ? Number(value).toLocaleString("en-US") : "");
+  };
 
   return (
-    <form id="preis-form" action={formAction}>
+    <form id="preis-form" action={formAction} onReset={() => setPriceValue("")}>
       <div className={classess["bodi-form-up"]}>
         <div className={classess["input-wrap"]}>
           <strong>Leistung.</strong>
@@ -39,9 +45,12 @@ export default function PriceFormDetect() {
           <input
             className={classess.input}
             placeholder="Geben Sie den Stückpreis an."
-            type="number"
+            type="text"
+            inputMode="numeric"
             id="pricevalue"
             name="pricevalue"
+            value={priceValue}
+            onChange={handlePriceChange}
             required
           />
         </div>
@@ -55,29 +64,22 @@ export default function PriceFormDetect() {
             type="text"
             id="description"
             name="description"
-            required
           />
         </div>
-        <input type="hidden" id="slug" name="slug" required />
-        <input
-          type="hidden"
-          id="instructions"
-          name="instructions"
-          required
-          value="1"
-        />
-        <input type="hidden" id="creator" name="creator" required value="1" />
-        <input type="hidden" id="image" name="image" required value="1" />
-        <input type="hidden" id="date" name="date" required value="1" />
-        <input type="hidden" id="detailes" name="detailes" required value="1" />
+        <input type="hidden" id="slug" name="slug" value="" />
+        <input type="hidden" id="instructions" name="instructions" value="" />
+        <input type="hidden" id="creator" name="creator" value="" />
+        <input type="hidden" id="image" name="image" value="" />
+        <input type="hidden" id="date" name="date" value="" />
+        <input type="hidden" id="detailes" name="detailes" value="" />
       </div>
-      {state.message && <p>{state.message}</p>}
+      {state?.message && <p>{state.message}</p>}{" "}
       <div className={classess["bodi-form-botton"]}>
-        <button className={classess.reset}>
+        <button type="reset" className={classess.reset}>
           <RiLoopRightFill size={16} />
           Zurücksetzen
         </button>
-        <button className={classess.save}>
+        <button type="submit" className={classess.save}>
           <IoSaveSharp size={16} />
           Speichern
         </button>
