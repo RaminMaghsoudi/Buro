@@ -8,7 +8,7 @@
 }
 .grid {
   display: grid;
-  grid-template-columns: 3% 12% 28% 6% 36% 8% 7%;
+  grid-template-columns: 3% 40% 6% 36% 8% 7%;
   width: 100%;
   align-items: stretch;
 }
@@ -70,6 +70,8 @@
 .price {
   font-weight: 500;
   white-space: nowrap;
+  font-family: CL;
+  font-size: 0.8rem;
 }
 .description {
   line-height: 1.8;
@@ -100,7 +102,7 @@
   background: transparent;
   cursor: pointer;
   font-size: 16px;
-  color: #687080;
+  color: #c34a4a;
 }
 .actions button:hover {
   color: #06838d;
@@ -118,4 +120,16 @@
   position: relative;
   right: 2px;
   top: 2px;
+}
+.service {
+  font-family: CL;
+  font-size: 0.8rem;
+}
+.service_type {
+  font-family: CL;
+  font-size: 0.9rem;
+}
+.description {
+  font-family: CL;
+  font-size: 0.8rem;
 }

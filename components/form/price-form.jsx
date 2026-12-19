@@ -3,11 +3,12 @@
 import classess from "./price-form.module.css";
 import { RiLoopRightFill } from "react-icons/ri";
 import { IoSaveSharp } from "react-icons/io5";
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { SavePrice } from "@/lib/actions";
 
 export default function PriceFormDetect({ encodedSlug }) {
   const [state, formAction] = useActionState(SavePrice, { message: null });
+  const [priceValue, setPriceValue] = useState("");
   const today = new Date();
   const datefa = today.toLocaleDateString("fa-IR", {
     year: "numeric",
@@ -29,9 +30,13 @@ export default function PriceFormDetect({ encodedSlug }) {
     today.getMinutes() +
     ":" +
     today.getSeconds();
+  const handlePriceChange = (e) => {
+    const value = e.target.value.replace(/\D/g, "");
+    setPriceValue(value ? Number(value).toLocaleString("en-US") : "");
+  };
 
   return (
-    <form id="preis-form" action={formAction}>
+    <form id="preis-form" action={formAction} onReset={() => setPriceValue("")}>
       <div className={classess["bodi-form-up"]}>
         <div className={classess["input-wrap"]}>
           <strong>Leistung.</strong>
@@ -60,9 +65,12 @@ export default function PriceFormDetect({ encodedSlug }) {
           <input
             className={classess.input}
             placeholder="Geben Sie den Stückpreis an."
-            type="number"
+            type="text"
+            inputMode="numeric"
             id="pricevalue"
             name="pricevalue"
+            value={priceValue}
+            onChange={handlePriceChange}
             required
           />
         </div>
@@ -76,7 +84,6 @@ export default function PriceFormDetect({ encodedSlug }) {
             type="text"
             id="description"
             name="description"
-            required
           />
         </div>
         <input
@@ -90,16 +97,16 @@ export default function PriceFormDetect({ encodedSlug }) {
         <input type="hidden" id="creator" name="creator" value="" />
         <input type="hidden" id="image" name="image" value="" />
         <input type="hidden" id="date" name="date" value={timenow} />
-        <input type="hidden" id="status" name="detailes" value="" />
+        <input type="hidden" id="status" name="status" value="Aktiv" />
         <input type="hidden" id="detailes" name="detailes" value="" />
       </div>
-      {state.message && <p>{state.message}</p>}
+      {state?.message && <p>{state.message}</p>}{" "}
       <div className={classess["bodi-form-botton"]}>
-        <button className={classess.reset}>
+        <button className={classess.reset} type="reset">
           <RiLoopRightFill size={16} />
           Zurücksetzen
         </button>
-        <button className={classess.save}>
+        <button className={classess.save} type="submit">
           <IoSaveSharp size={16} />
           Speichern
         </button>

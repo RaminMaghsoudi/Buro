@@ -13,6 +13,7 @@ import { getAllPrices } from "../../lib/preactions";
 
 export default async function PriceForm({ encodedSlug }) {
   const GetAllPrices = await getAllPrices();
+  const lastPrice = GetAllPrices[GetAllPrices.length - 1];
 
   return (
     <main className={classess.wrapper}>
@@ -61,18 +62,12 @@ export default async function PriceForm({ encodedSlug }) {
           <PriceFormDetect encodedSlug={encodedSlug} />
         </div>
       </section>
-      <footer className={classess.footer}>
-        <div className={classess["footer-header"]}>
-          <div className={classess["footer-header-title"]}>
-            <Image src={list} alt="listen" width={35} height={35} />
-            <h1 className={classess["footer-header-title-text"]}>
-              Aktuelle Preisliste
-            </h1>
-          </div>
-          <div className={classess["footer-header-info"]}>
-            <AccordionMenu />
-          </div>
-        </div>
+      <footer
+        className={classess.footer}
+        style={{
+          justifyContent: GetAllPrices.length === 0 ? "center" : "flex-start",
+        }}
+      >
         {GetAllPrices.length === 0 ? (
           <>
             <Image src={empty} alt="Empty" width={120} height={76} />
@@ -87,7 +82,23 @@ export default async function PriceForm({ encodedSlug }) {
             </span>
           </>
         ) : (
-          <PriceTables status={0} />
+          <>
+            <div className={classess["footer-header"]}>
+              <div className={classess["footer-header-title"]}>
+                <Image src={list} alt="listen" width={35} height={35} />
+                <h1 className={classess["footer-header-title-text"]}>
+                  Aktuelle Preisliste{" "}
+                  <span className={classess["footer-header-title-text-"]}>
+                    {GetAllPrices.length === 0 ? null : lastPrice.service}
+                  </span>
+                </h1>
+              </div>
+              <div className={classess["footer-header-info"]}>
+                <AccordionMenu />
+              </div>
+            </div>
+            <PriceTables status={0} GetAllPrices={GetAllPrices} />
+          </>
         )}
       </footer>
     </main>

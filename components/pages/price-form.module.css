@@ -216,3 +216,12 @@
   font-family: CL;
   font-size: 0.8rem;
 }
+.footer-header-title-text- {
+  font-family: CL;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  color: #16834a;
+  background-color: #e8f7ef;
+  padding: 5px 10px 5px 10px;
+  border-radius: 8px;
+}

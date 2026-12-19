@@ -1,13 +1,12 @@
-import { records } from "@/data/DATA";
 import styles from "./price-table.module.css";
 import { IoMdCheckmark } from "react-icons/io";
 
-export default function PriceTables({ status }) {
+export default function PriceTables({ status, GetAllPrices }) {
   return (
     <div className={styles.container}>
       <div className={`${styles.grid} ${styles.tableHeader}`}>
         <div>#</div>
-        <div>Leistung.</div>
+        {/* <div>Leistung.</div> */}
         <div>Leistungsart.</div>
         <div>Preis.</div>
         <div>Beschreibung.</div>
@@ -21,12 +20,14 @@ export default function PriceTables({ status }) {
             : `${styles.scrollAreastatus} ${styles.scrollArea}`
         }
       >
-        {records.map((item, index) => (
+        {GetAllPrices.map((item, index) => (
           <div className={`${styles.grid} ${styles.tableRow}`} key={item.id}>
             <div className={styles.number}>{index + 1}</div>
-            <div>{item.service}</div>
-            <div>{item.type}</div>
-            <div className={styles.price}>{item.price}</div>
+            {/* <div className={styles.service}>{item.service}</div> */}
+            <div className={styles.service_type}>{item.service_type}</div>
+            <div className={styles.price}>
+              {Number(item.pricevalue).toLocaleString("en-US")}
+            </div>
             <div className={styles.description}>{item.description}</div>
             <div>
               <span
