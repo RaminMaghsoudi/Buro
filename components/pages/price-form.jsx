@@ -58,7 +58,7 @@ export default async function PriceForm({ encodedSlug }) {
           </div>
         </div>
         <div className={classess["bodi-form"]}>
-          <PriceFormDetect />
+          <PriceFormDetect encodedSlug={encodedSlug} />
         </div>
       </section>
       <footer className={classess.footer}>

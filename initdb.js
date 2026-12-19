@@ -11,9 +11,10 @@ db.prepare(
        pricevalue INTEGER NOT NULL,
        description TEXT,
        instructions TEXT,
-       creator TEXT NOT NULL,
+       creator TEXT,
        image TEXT,
-       date TEXT NOT NULL,
+       date TEXT,
+       status TEXT,
        detailes TEXT
     )
 `,
@@ -31,6 +32,7 @@ async function initData() {
          @creator,
          @image,
          @date,
+         @status,
          @detailes
       )
    `);

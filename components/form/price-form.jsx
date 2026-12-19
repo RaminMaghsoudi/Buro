@@ -6,8 +6,29 @@ import { IoSaveSharp } from "react-icons/io5";
 import { useActionState } from "react";
 import { SavePrice } from "@/lib/actions";
 
-export default function PriceFormDetect() {
+export default function PriceFormDetect({ encodedSlug }) {
   const [state, formAction] = useActionState(SavePrice, { message: null });
+  const today = new Date();
+  const datefa = today.toLocaleDateString("fa-IR", {
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  });
+  const timenow =
+    today.getMonth() +
+    "-" +
+    today.getDate() +
+    "-" +
+    today.getFullYear() +
+    "(" +
+    datefa +
+    ")" +
+    " | " +
+    today.getHours() +
+    ":" +
+    today.getMinutes() +
+    ":" +
+    today.getSeconds();
 
   return (
     <form id="preis-form" action={formAction}>
@@ -58,18 +79,19 @@ export default function PriceFormDetect() {
             required
           />
         </div>
-        <input type="hidden" id="slug" name="slug" required />
         <input
           type="hidden"
-          id="instructions"
-          name="instructions"
+          id="slug"
+          name="slug"
           required
-          value="1"
+          value={encodedSlug}
         />
-        <input type="hidden" id="creator" name="creator" required value="1" />
-        <input type="hidden" id="image" name="image" required value="1" />
-        <input type="hidden" id="date" name="date" required value="1" />
-        <input type="hidden" id="detailes" name="detailes" required value="1" />
+        <input type="hidden" id="instructions" name="instructions" value="" />
+        <input type="hidden" id="creator" name="creator" value="" />
+        <input type="hidden" id="image" name="image" value="" />
+        <input type="hidden" id="date" name="date" value={timenow} />
+        <input type="hidden" id="status" name="detailes" value="" />
+        <input type="hidden" id="detailes" name="detailes" value="" />
       </div>
       {state.message && <p>{state.message}</p>}
       <div className={classess["bodi-form-botton"]}>
