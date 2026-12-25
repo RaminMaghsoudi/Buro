@@ -1,3 +1,4 @@
+import GlobalLoading from "@/components/loading/GlobalLoading";
 import MainHeader from "../components/header/main-header";
 import "./globals.css";
 import { Box } from "@mui/material";
@@ -12,6 +13,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <Box className="Wrapper">
+          <GlobalLoading />
           <MainHeader />
           {children}
         </Box>

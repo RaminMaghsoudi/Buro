@@ -1,0 +1,8 @@
+.SettingPageSlug {
+  width: calc(100% - 400px);
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}

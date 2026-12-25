@@ -5,10 +5,16 @@ import { main_context } from "@/components/context/Context";
 import { MdEmail } from "react-icons/md";
 import { TfiWorld } from "react-icons/tfi";
 import { FaLocationDot } from "react-icons/fa6";
+import DIV from "../components/motion/DIV";
 
 export default function Home() {
   return (
-    <main className={classess["home-page"]}>
+    <DIV
+      className={classess["home-page"]}
+      initial={{ opacity: 0, y: -40 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 1, delay: 0.9 }}
+    >
       <section className={classess.section}>
         <Image
           src={scan}
@@ -41,8 +47,7 @@ export default function Home() {
           </div>
           <span className={classess.web}>www.tessa2.us</span>
         </section>
-       
       </section>
-    </main>
+    </DIV>
   );
 }

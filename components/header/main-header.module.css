@@ -5,12 +5,15 @@
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  background-color: #e2eceb;
-  border-right: 1px solid #d0f1ee;
+  background-color: #f6f6f6;
+  border-right: 1px solid #e4e4e4;
 }
 .main-header-menu {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+.main-footer-avatar {
+  margin-bottom: 25px;
 }

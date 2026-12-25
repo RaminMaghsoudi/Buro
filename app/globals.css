@@ -79,3 +79,13 @@ body {
 /* .Wrapper::-webkit-scrollbar {
   display: none;
 } */
+.Apps {
+  width: calc(100% - 50px);
+  height: 100vh;
+  position: fixed;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-left: 50px;
+}

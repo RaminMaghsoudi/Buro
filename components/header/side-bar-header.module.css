@@ -1,0 +1,22 @@
+.header {
+  width: 250px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: 15px;
+}
+.Icon {
+  padding: 10px;
+  background-color: #e2f3f6;
+  color: #048197;
+  border-radius: 15px;
+}
+.maintitle {
+  font-family: CB;
+  font-size: 1.3rem;
+  border-left: 1px solid #a5b1c0;
+  padding-left: 10px;
+  margin-left: 15px;
+}
