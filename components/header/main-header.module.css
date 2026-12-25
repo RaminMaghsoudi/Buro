@@ -1,19 +1,16 @@
 .main-header {
-  width: 50px;
+  width: 48px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  background-color: #f6f6f6;
-  border-right: 1px solid #e4e4e4;
+  background-color: #e2eceb;
+  border-right: 1px solid #d0f1ee;
 }
-.main-header-header {
+.main-header-menu {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-}
-.main-footer-avatar {
-  margin-bottom: 25px;
 }

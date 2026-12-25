@@ -3,14 +3,14 @@
 import Link from "next/link";
 import classess from "./nav-link.module.css";
 import { usePathname } from "next/navigation";
-import { menuItems } from "@/data/DATA";
+import { main_header } from "../context/Context";
 
 export default function Navlink() {
   const path = usePathname();
 
   return (
     <>
-      {menuItems.map(({ id, href, label, icon: Icon }) => {
+      {main_header.map(({ id, href, label, icon: Icon }) => {
         return (
           <Link
             key={href}
@@ -21,20 +21,20 @@ export default function Navlink() {
           >
             <Icon
               className={
-                path.startsWith(href) && id !== 1
+                path.startsWith(href) && id !== 0
                   ? `${classess["main-header-icon"]} ${classess.active}`
                   : classess["main-header-icon"]
               }
               aria-hidden="true"
               focusable="false"
               size={
-                id === 1
+                id === 0
                   ? 19
-                  : id === 2
+                  : id === 1
                     ? 18
-                    : id === 3
+                    : id === 2
                       ? 21
-                      : id === 4
+                      : id === 3
                         ? 20
                         : 20
               }

@@ -7,8 +7,3 @@
   justify-content: flex-start;
   overflow: hidden;
 }
-.MainContent {
-  height: 100%;
-  min-width: 0;
-  flex-shrink: 0;
-}
